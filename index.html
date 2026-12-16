@@ -49,7 +49,7 @@
 /* ES5 only: runs before the module. Pushes the settings the bootstrap reads
    out of location.search, exactly like the 1404hen page does. */
 (function(){
-  var Q = "h1=1&repl=1&slots=5000000&primattempts=3";
+  var Q = "h1=1&repl=1&slots=5000000&primattempts=6";
   var BARE = location.pathname;
   function set(q){
     try{ history.replaceState(null, "", q ? (BARE + "?" + q) : BARE); }catch(e){}
@@ -127,7 +127,7 @@
 <script>
 (function(){
   var m=document.createElement("script");m.type="module";
-  m.src="./chain_afunix.js?v=gold14-02";document.body.appendChild(m);
+  m.src="./chain_afunix.js?v=gold14-03";document.body.appendChild(m);
 })();
 </script>
 </body>
